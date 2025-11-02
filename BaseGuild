@@ -1,0 +1,53 @@
+# Base Network Overview
+
+**Base** is a secure, low-cost, and developer-friendly Ethereum Layer 2 network built on the **OP Stack** in collaboration with Optimism.  
+It aims to bring the next billion users onchain by providing a scalable environment for building decentralized apps, protocols, and onchain experiences.
+
+---
+
+## 🔹 Key Features
+
+- **Scalability:**  
+  Base leverages Optimistic Rollup technology to batch transactions and reduce gas fees while maintaining Ethereum-level security.
+
+- **Security:**  
+  Built on the same underlying security model as Ethereum, with full data availability on L1.
+
+- **Low Fees:**  
+  Significantly lower gas costs compared to mainnet, enabling mass adoption of dApps.
+
+- **Interoperability:**  
+  As part of the Superchain vision, Base is designed to be interoperable with other chains built using the OP Stack.
+
+- **Open Source:**  
+  Fully open-source and permissionless. Developers can deploy smart contracts using familiar Ethereum tools (Solidity, Hardhat, Foundry, etc.).
+
+---
+
+## 🔹 Use Cases
+
+- Onchain identity & reputation systems  
+- NFT marketplaces and digital collectibles  
+- Onchain gaming and social apps  
+- Scalable DeFi protocols  
+- Enterprise-level blockchain solutions
+
+---
+
+## 🔹 Ecosystem & Vision
+
+Base is not intended to issue its own token.  
+The network focuses on **long-term decentralization**, **open-source collaboration**, and **onboarding the next wave of builders** to Web3.
+
+---
+
+## 🔹 Resources
+
+- Official site: [https://base.org](https://base.org)  
+- Developer docs: [https://docs.base.org](https://docs.base.org)  
+- GitHub: [https://github.com/base-org](https://github.com/base-org)  
+- Explorer: [https://basescan.org](https://basescan.org)
+
+---
+
+**Base — the bridge from Coinbase to the open internet.**
